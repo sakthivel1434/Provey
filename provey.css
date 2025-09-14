@@ -1,0 +1,75 @@
+.main {
+  border: 1px solid black;
+  height: 65vh;
+  width: 20vw;
+  padding-left: 40px;
+  padding-top: 20px;
+  padding-right: 40px;
+  padding-bottom: 10px;
+}
+.tophead {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 10px;
+}
+.btn {
+  background-color: green;
+  color: white;
+  text-align: center;
+  height: 30px;
+  width: 300px;
+  border-radius: 10px;
+}
+.labels {
+  display: flex;
+  gap: 25px;
+}
+.border1 {
+  border: 1px solid black;
+  border-radius: 6px;
+  padding: 10px;
+}
+.footer {
+  display: flex;
+  gap: 127px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+.lastword {
+  font-size: small;
+  padding-left: 170px;
+}
+.padbottom {
+  padding-bottom: 30px;
+}
+.top-head {
+  text-transform: capitalize;
+  display: flex;
+  justify-content: center;
+  color: rgb(2, 86, 2);
+}
+.sizecolour {
+  padding-left: 50px;
+}
+.underline {
+  display: block; /* make it take full width */
+  border-bottom: 2px solid black;
+  margin: 10px 0;
+}
+.exsize {
+  transition: all 0.3s ease; /* smooth animation */
+  overflow: hidden;
+  display: none;
+}
+.head {
+  display: flex;
+  gap: 100px;
+}
+.expanded.exsize {
+  display: block;
+}
+
+.exsize .expanded {
+  height: 30px; /* expanded height */
+  background-color: #252222;
+}
